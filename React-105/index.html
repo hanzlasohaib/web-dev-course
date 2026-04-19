@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Why React?</title>
+    <style>
+        .box1{
+            color: red;
+            height: 120px;
+            width: 120px;
+            border:2px solid black;
+            padding: 3px;
+            margin: 2px;
+        }
+    </style>
+</head>
+<body>
+    <div style="background-color: blanchedalmond" class="box box1">This is Box 1</div>
+    <div class="box box2">This is Box 2</div>
+    <div class="box box3">This is Box 3</div>
+
+    <button>On Click</button>
+
+    <script>
+        setTimeout(() => {
+            document.querySelector('.box1').innerHTML = "Hello, I am Box 1";
+        }, 2000);
+        setTimeout(() => {
+            document.querySelector('.box2').innerHTML = "Hello, I am Box 2";
+        }, 3000);
+        setTimeout(() => {
+            document.querySelector('.box3').innerHTML = "Hello, I am Box 3"; 
+        }, 4000);
+    </script>
+</body>
+</html>

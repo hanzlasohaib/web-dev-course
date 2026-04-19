@@ -1,0 +1,15 @@
+nav, ul{
+    display: flex;
+}
+li{
+    color: tomato;
+    list-style-type: none;
+    text-decoration-line: underline;
+}
+ul{
+    gap: 40px;
+}
+nav{
+    background-color:blanchedalmond;
+    padding: 25px;
+}
